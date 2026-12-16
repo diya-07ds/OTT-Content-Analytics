@@ -51,7 +51,7 @@ SQL queries were used to analyze:
 - Movie duration and TV show seasons.
 
 ## Power BI Dashboard
-
+![OTT Content & Viewer Analytics Dashboard](OTT_Dashboard.png)
 An interactive dashboard was developed to visualize the analysis.
 
 Dashboard features:
